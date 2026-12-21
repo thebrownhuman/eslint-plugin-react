@@ -65,6 +65,7 @@ This change log adheres to standards from [Keep a CHANGELOG](https://keepachange
 * [`static-property-placement`]: do not report a type-annotated `props` instance field as `propTypes` (@ljharb)
 * [`static-property-placement`]: do not report a type-annotated `context` instance field as `contextTypes` ([#4060][] @b84330808)
 * [`jsx-fragments`]: only treat a destructured `Fragment` as a fragment, not other components destructured from React ([#4062][] @nk-batman21)
+* [`jsx-one-expression-per-line`]: keep the space between text and the next element or expression when autofixing ([#XXXX][] @thebrownhuman)
 
 ### Changed
 * [`react-in-jsx-scope`], [`jsx-uses-react`]: automatically disable when React >= 19 is detected ([#XXXX][] @jonkoops)
